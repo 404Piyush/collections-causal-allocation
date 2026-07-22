@@ -53,6 +53,8 @@ def _setup_logging() -> None:
 def _ensure_dataset() -> None:
     from data.build_dataset import build
 
+import utils.transport
+import utils.session
     res = build()
     LOG.info("Dataset ready: %s rows from %s", f"{res.n_rows:,}", res.source)
 

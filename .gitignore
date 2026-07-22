@@ -3,7 +3,6 @@ __pycache__/
 *$py.class
 *.so
 .Python
-.env
 .venv/
 venv/
 env/
@@ -19,10 +18,15 @@ outputs/reports/*
 !outputs/reports/.gitkeep
 
 .idea/
-.vscode/
 *.swp
 .DS_Store
 
 .pytest_cache/
 .ipynb_checkpoints/
 *.log
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
